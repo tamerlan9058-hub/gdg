@@ -1,0 +1,114 @@
+{
+  "name": "Cosmos",
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Inputs": {
+        "$path": "src/assets/Inputs.model.json"
+      },
+      "Shared": {
+        "$path": "src/shared"
+      },
+      "Assets": {
+        "$className": "Folder",
+        "ScoutShip": {
+          "$path": "src/assets/ScoutShip.rbxmx"
+        },
+        "MarsRocks": {
+          "$path": "src/assets/MarsRocks.rbxmx"
+        },
+        "FarPlanet": {
+          "$className": "SurfaceAppearance",
+          "$properties": {
+            "ColorMap": "rbxassetid://128770857380413",
+            "NormalMap": "rbxassetid://95382577559233",
+            "RoughnessMap": "rbxassetid://101265008830793"
+          }
+        }
+      }
+    },
+
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Server": {
+        "$path": "src/server"
+      }
+    },
+
+    "ServerStorage": {
+      "$className": "ServerStorage",
+      "Assets": {
+        "$className": "Folder",
+        "ScoutShip": {
+          "$path": "src/assets/ScoutShip.rbxmx"
+        }
+      }
+    },
+
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "$properties": {
+        "CameraMode": "LockFirstPerson",
+        "CameraMinZoomDistance": 0.5,
+        "CameraMaxZoomDistance": 0.5
+      },
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "Client": {
+          "$path": "src/client"
+        }
+      }
+    },
+
+    "Lighting": {
+      "$className": "Lighting",
+      "$properties": {
+        "LightingStyle": "Realistic"
+      }
+    },
+
+    "Players": {
+      "$className": "Players",
+      "$properties": {
+        "CharacterAutoLoads": true
+      }
+    },
+
+    "MaterialService": {
+      "$className": "MaterialService",
+      "MarsDust2": {
+        "$className": "MaterialVariant",
+        "$properties": {
+          "BaseMaterial": "Sandstone",
+          "MaterialPattern": "Organic",
+          "StudsPerTile": 18,
+          "ColorMap": "rbxassetid://77471461032677",
+          "NormalMap": "rbxassetid://91674878505507",
+          "RoughnessMap": "rbxassetid://122590886868474",
+          "MetalnessMap": "rbxassetid://89759147690754"
+        }
+      },
+      "MarsCliffRock1": {
+        "$className": "MaterialVariant",
+        "$properties": {
+          "BaseMaterial": "Sandstone",
+          "MaterialPattern": "Organic",
+          "StudsPerTile": 22,
+          "ColorMap": "rbxassetid://75701136126536",
+          "NormalMap": "rbxassetid://108917028515714",
+          "RoughnessMap": "rbxassetid://122590886868474",
+          "MetalnessMap": "rbxassetid://89759147690754"
+        }
+      }
+    },
+
+    "Workspace": {
+      "$className": "Workspace",
+      "$properties": {
+        "StreamingEnabled": false
+      }
+    }
+  }
+}

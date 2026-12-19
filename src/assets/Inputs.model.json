@@ -1,0 +1,676 @@
+{
+  "className": "Folder",
+  "children": [
+    {
+      "name": "ScoutAccess",
+      "className": "InputContext",
+      "properties": {
+        "Priority": 2300,
+        "Enabled": true,
+        "Sink": true
+      },
+      "children": [
+        {
+          "name": "Board",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "F",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "F"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Settings",
+      "className": "InputContext",
+      "properties": {
+        "Priority": 2400,
+        "Enabled": true,
+        "Sink": false
+      },
+      "children": [
+        {
+          "name": "Toggle",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "N",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "N"
+              }
+            }
+          ]
+        },
+        {
+          "name": "SkipTutorial",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "K",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "K"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Team",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "T",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "T"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Menu",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "P",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "P"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StationDock",
+      "className": "InputContext",
+      "properties": {
+        "Priority": 2350,
+        "Enabled": false,
+        "Sink": true
+      },
+      "children": [
+        {
+          "name": "Dock",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "E",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "E"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Building",
+      "className": "InputContext",
+      "properties": {
+        "Priority": 2275,
+        "Enabled": false,
+        "Sink": true
+      },
+      "children": [
+        {
+          "name": "Rotate",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "R",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "R"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Pick",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "Mouse",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "MouseRightButton"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Confirm",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "Mouse",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "MouseLeftButton"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FlagPickup",
+      "className": "InputContext",
+      "properties": {
+        "Priority": 2250,
+        "Enabled": false,
+        "Sink": true
+      },
+      "children": [
+        {
+          "name": "PickUp",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "E",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "E"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Inventory",
+      "className": "InputContext",
+      "properties": {
+        "Priority": 2200,
+        "Enabled": true,
+        "Sink": false
+      },
+      "children": [
+        {
+          "name": "Use",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "Mouse",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "MouseLeftButton"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Slot1",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "One",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "One"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Slot2",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "Two",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "Two"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Slot3",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "Three",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "Three"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Slot4",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "Four",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "Four"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Slot5",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "Five",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "Five"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Slot6",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "Six",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "Six"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Slot7",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "Seven",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "Seven"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Slot8",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "Eight",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "Eight"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Slot9",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "Nine",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "Nine"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Toggle",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "B",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "B"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ScoutFlight",
+      "className": "InputContext",
+      "properties": {
+        "Priority": 2300,
+        "Enabled": false,
+        "Sink": true
+      },
+      "children": [
+        {
+          "name": "Forward",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "W",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "W"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Reverse",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "S",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "S"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Left",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "A",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "A"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Right",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "D",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "D"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Lift",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "Space",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "Space"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Descend",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "LeftControl",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "LeftControl"
+              }
+            },
+            {
+              "name": "Q",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "Q"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Boost",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "LeftShift",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "LeftShift"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Camera",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "V",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "V"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Look",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Direction2D"
+          },
+          "children": [
+            {
+              "name": "MouseDelta",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "MouseDelta"
+              }
+            }
+          ]
+        },
+        {
+          "name": "StrafeLeft",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "Z",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "Z"
+              }
+            }
+          ]
+        },
+        {
+          "name": "StrafeRight",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "X",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "X"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Planet",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "R",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "R"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Weapon",
+      "className": "InputContext",
+      "properties": {
+        "Priority": 2290,
+        "Enabled": false,
+        "Sink": true
+      },
+      "children": [
+        {
+          "name": "Fire",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "MouseLeftButton",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "MouseLeftButton"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Aim",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "MouseRightButton",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "MouseRightButton"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Reload",
+          "className": "InputAction",
+          "properties": {
+            "Type": "Bool"
+          },
+          "children": [
+            {
+              "name": "R",
+              "className": "InputBinding",
+              "properties": {
+                "KeyCode": "R"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
